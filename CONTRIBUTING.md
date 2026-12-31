@@ -25,7 +25,11 @@ Please keep in mind the following when creating a PR:
 
 ## AI usage
 
-At this time Hypospray is not accepting any pull requests with AI generated code or text. Hypospray is mainly a project for learning about CDI and dependency injection, so the use of AI to generate code defeats the learning purpose.
+At this time Hypospray is not accepting any pull requests with AI generated code or text.
+
+Hypospray is mainly a project for learning about CDI and dependency injection, the use of AI to generate code or text goes against the stated learning goal.
 
 AI generated text can often be difficult for humans to read, with long rambling paragraphs of text. AI may be used to translate PR descriptions and issue/PR discussions, if English is not your first language. However, the original text must be your words, not AI generated.
+
+These AI guidelines may change in the future, but for now AI generated code and documentation are not allowed.
 
