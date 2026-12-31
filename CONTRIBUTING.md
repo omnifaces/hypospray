@@ -8,11 +8,20 @@ There are multiple ways to help the project:
 
 To contribute code or documentation, please find any open issue that is unassigned (or create one if one does not seem to exist). Issues that are good for first time contributors will be explicitly labeled as such. Please check if no one is actively working on this issue and leave a comment indicating you would like to work on the issue. Then make the changes and create a PR for them.
 
+## Creating a PR
+
 Please keep in mind the following when creating a PR:
 
- * Please fork the repository and create a dedicated branch for your changes from the `develop` branch.
- * Keep the PR focused on the issue at hand. Small clean-ups along the way may be allowed, but please keep them to a minimum, it's better to open separate PRs for cleanup work.
+ * Please fork the repository and create a dedicated branch for your changes from the appropriate branch. Which branch is the most appropriate is explained in the "Branches" section below.
+ * Keep the PR focused on the issue at hand. Small clean-ups along the way are allowed, but please keep them to a minimum, it's better to open separate PRs for cleanup work.
  * Please clearly described what changed in the PR description and why. Make sure to reference the corresponding issue (such as "Part of #XX" or "Closes #XX", where "XX" is the issue number).
+
+## Branches
+
+ * `develop` - the main development branch, most PRs should target this branch.
+ * `release/x.y.z` - release branch for pre-release ramp-down on version `x.y.z`, PRs should only target this if they are required for the `x.y.z` release.
+ * `hotfix/x.y.z` - Hotfix branch for the `x.y.z-1` release. PRs should only target this if they are for urgent hotfixes that need to go into the next hotfix. If in doubt, please ask a maintainer.
+ * `main` - Branch containing all released changes. PRs must never target this branch.
 
 ## AI usage
 
